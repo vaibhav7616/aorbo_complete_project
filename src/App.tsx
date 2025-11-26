@@ -14,7 +14,7 @@ import TripStylesPage from './components/TripStylesPage';
 import WhyUs from './components/WhyUs';
 
 import type { Trek } from './data/treks';
-import { treks } from './data/treks';
+import { treks } from "./data/treks";
 
 
 console.log(treks[0].destination);  // Expect: "Coonoor"
